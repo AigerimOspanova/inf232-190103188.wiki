@@ -1,0 +1,3 @@
+Welcome to the inf232-190103188 wiki!
+
+Hi my name is Aigerim, my friends name is Hera. I am 18 years old and a second-year student of Suleiman Demirel University. I am studying to be a programmer, and at the same time I am engaged in graphic design. I think I will go into this field until I get tired of it, and if I get tired of it, then I will go to a tattoo artist. According to the zodiac sign, I am Libra-friendly, sociable extroverts. I love to draw, and make clay figurines, papier mache masks, take photos, edit and much more. A lot of hobbies. I think that's it!!!
